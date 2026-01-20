@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+/* Definimos el color corporativo para usarlo como clase personalizada */
+@theme {
+  --color-primary: #0a0f2c;
+}
+
+/* Limpieza de márgenes básicos */
+body {
+  margin: 0;
+  padding: 0;
+}
